@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --eink-white: #FFFFFF;
+    --eink-light: #D4D4D4;
+    --eink-dark: #666666;
+    --eink-black: #000000;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    height: 100dvh;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    overscroll-behavior: none;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+    font-family: 'Noto Sans SC', 'HarmonyOS Sans SC', 'PingFang SC', 'Droid Sans Fallback', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #FFFFFF;
+    color: #000000;
+  }
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.font-sketch {
+  font-family: 'Noto Sans SC', 'HarmonyOS Sans SC', 'Droid Sans Fallback', -apple-system, sans-serif;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.pixel-svg {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* ======================== 四阶灰度像素墨水屏样式 (.theme-eink) ======================== */
+.theme-eink {
+  background-color: #FFFFFF;
+  color: #000000;
+  -webkit-font-smoothing: none;
+}
+
+.theme-eink,
+.theme-eink * {
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+  text-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+/* Crisp retro 2px pixel-stepped panel & button styling (4-shade grayscale) */
+.theme-eink .sketch-box,
+.theme-eink .sketch-box-sm {
+  background-color: #FFFFFF;
+  border: 2px solid #000000;
+  border-radius: 2px;
+  box-shadow: 2px 2px 0px #000000;
+  color: #000000;
+}
+
+.theme-eink .sketch-btn {
+  border: 2px solid #000000;
+  border-radius: 2px;
+  box-shadow: 2px 2px 0px #000000;
+  font-weight: 700;
+}
+
+.theme-eink .sketch-btn:disabled {
+  opacity: 1;
+  border-style: dashed;
+  border-color: #666666;
+  background-color: #FFFFFF;
+  color: #666666;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+/* Crisp pixel scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FFFFFF;
+  border-left: 1px solid #000000;
+}
+::-webkit-scrollbar-thumb {
+  background: #000000;
+  border-radius: 0;
+}

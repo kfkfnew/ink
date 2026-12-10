@@ -1,0 +1,6 @@
+{
+  "name": "墨迹尖塔 Inkspire",
+  "description": "笔记本墨水涂鸦简笔画风格的肉鸽卡牌构筑游戏，拥有三大文具主题职业、50+张策略卡牌与15层随机分支尖塔挑战。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
